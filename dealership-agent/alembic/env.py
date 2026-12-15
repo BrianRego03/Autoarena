@@ -14,6 +14,7 @@ from app.db.base import Base
 # Import models here as we create them.
 from app.models import dealership
 from app.models import salesperson
+from app.models import manager
 
 config = context.config
 
