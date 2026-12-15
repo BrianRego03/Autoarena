@@ -1,0 +1,98 @@
+
+{
+  "catalogue_id": "AUTOARENA-INDIA-CATALOGUE-001",
+  "version": 1,
+  "market": "IN",
+  "currency": "INR",
+  "data_classification": "SYNTHETIC_SIMULATION_WITH_REAL_VEHICLE_REFERENCES",
+  "models": [
+    {
+      "model_id": "HYU-CRETA",
+      "manufacturer": "Hyundai",
+      "model_name": "Creta",
+      "vehicle_type": "SUV",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "DIESEL"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "HYU-VENUE",
+      "manufacturer": "Hyundai",
+      "model_name": "Venue",
+      "vehicle_type": "COMPACT_SUV",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "DIESEL"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "TAT-NEXON",
+      "manufacturer": "Tata Motors",
+      "model_name": "Nexon",
+      "vehicle_type": "COMPACT_SUV",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "DIESEL", "ELECTRIC"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "TAT-CURVV",
+      "manufacturer": "Tata Motors",
+      "model_name": "Curvv",
+      "vehicle_type": "SUV_COUPE",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "DIESEL", "ELECTRIC"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "MS-GRAND-VITARA",
+      "manufacturer": "Maruti Suzuki",
+      "model_name": "Grand Vitara",
+      "vehicle_type": "SUV",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "HYBRID", "CNG"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "MS-BREZZA",
+      "manufacturer": "Maruti Suzuki",
+      "model_name": "Brezza",
+      "vehicle_type": "COMPACT_SUV",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "CNG"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "MAH-XUV-3XO",
+      "manufacturer": "Mahindra",
+      "model_name": "XUV 3XO",
+      "vehicle_type": "COMPACT_SUV",
+      "seating_capacity": 5,
+      "fuel_types": ["PETROL", "DIESEL"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    },
+    {
+      "model_id": "MAH-SCORPIO-N",
+      "manufacturer": "Mahindra",
+      "model_name": "Scorpio-N",
+      "vehicle_type": "SUV",
+      "seating_capacity": 7,
+      "fuel_types": ["PETROL", "DIESEL"],
+      "transmissions": ["MANUAL", "AUTOMATIC"],
+      "status": "ACTIVE",
+      "variants": []
+    }
+  ]
+}

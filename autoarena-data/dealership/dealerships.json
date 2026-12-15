@@ -1,0 +1,77 @@
+
+{
+  "dataset_id": "AUTOARENA-DEALERSHIPS-001",
+  "version": 1,
+  "data_classification": "SYNTHETIC_SIMULATION",
+  "dealership_group": {
+    "id": "ASTRA-MOBILITY-GROUP",
+    "name": "Astra Mobility Group",
+    "description": "Fictional multi-brand automotive dealership group created for the AutoArena simulation."
+  },
+  "dealerships": [
+    {
+      "id": "DEALER-METRO-HYUNDAI",
+      "name": "Metro Hyundai",
+      "manufacturer": "Hyundai",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "area": "Rajajinagar",
+        "country": "India"
+      },
+      "strategy": {
+        "primary": "MARGIN_PROTECTION",
+        "description": "Protect selling margins while emphasizing vehicle features, ownership experience and financing options."
+      },
+      "active": true
+    },
+    {
+      "id": "DEALER-DECCAN-TATA",
+      "name": "Deccan Tata Motors",
+      "manufacturer": "Tata Motors",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "area": "Whitefield",
+        "country": "India"
+      },
+      "strategy": {
+        "primary": "INVENTORY_CLEARANCE",
+        "description": "Prioritize moving aging inventory while emphasizing safety, value and product features."
+      },
+      "active": true
+    },
+    {
+      "id": "DEALER-PRESTIGE-NEXA",
+      "name": "Prestige Nexa",
+      "manufacturer": "Maruti Suzuki",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "area": "Jayanagar",
+        "country": "India"
+      },
+      "strategy": {
+        "primary": "VOLUME_AND_ACCESSORIES",
+        "description": "Prioritize sales volume and customer relationships, with opportunities to increase accessory and service-package sales."
+      },
+      "active": true
+    },
+    {
+      "id": "DEALER-APEX-MAHINDRA",
+      "name": "Apex Mahindra",
+      "manufacturer": "Mahindra",
+      "location": {
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "area": "Yelahanka",
+        "country": "India"
+      },
+      "strategy": {
+        "primary": "PRODUCT_POSITIONING",
+        "description": "Emphasize product capabilities and positioning, with manager-approved concessions for suitable deals."
+      },
+      "active": true
+    }
+  ]
+}
