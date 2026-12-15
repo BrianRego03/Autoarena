@@ -19,6 +19,7 @@ from app.models import vehicle_model
 from app.models import vehicle_variant
 from app.models import inventory
 from app.models import dealer_pricing
+from app.models import discount_policy
 
 config = context.config
 
