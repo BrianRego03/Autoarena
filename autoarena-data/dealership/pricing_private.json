@@ -1,0 +1,207 @@
+
+{
+  "dataset_id": "AUTOARENA-PRIVATE-PRICING-001",
+  "version": 1,
+  "data_classification": "CONFIDENTIAL_DEALERSHIP_SIMULATION_DATA",
+  "currency": "INR",
+  "pricing_basis": "PROVISIONAL_SYNTHETIC_VALUES_PENDING_VARIANT_VERIFICATION",
+  "access_policy": {
+    "owner": "DEALERSHIP_AGENT",
+    "customer_agent_access": false,
+    "public_api_access": false
+  },
+  "pricing": [
+    {
+      "stock_id": "STOCK-HYU-001",
+      "reference_ex_showroom": 1400000,
+      "dealer_acquisition_cost": 1280000,
+      "target_selling_price": 1360000,
+      "minimum_selling_price": 1320000,
+      "maximum_discount": 80000
+    },
+    {
+      "stock_id": "STOCK-HYU-002",
+      "reference_ex_showroom": 1400000,
+      "dealer_acquisition_cost": 1270000,
+      "target_selling_price": 1360000,
+      "minimum_selling_price": 1320000,
+      "maximum_discount": 80000
+    },
+    {
+      "stock_id": "STOCK-HYU-003",
+      "reference_ex_showroom": 1400000,
+      "dealer_acquisition_cost": 1250000,
+      "target_selling_price": 1350000,
+      "minimum_selling_price": 1300000,
+      "maximum_discount": 100000
+    },
+    {
+      "stock_id": "STOCK-HYU-004",
+      "reference_ex_showroom": 1000000,
+      "dealer_acquisition_cost": 915000,
+      "target_selling_price": 970000,
+      "minimum_selling_price": 950000,
+      "maximum_discount": 50000
+    },
+    {
+      "stock_id": "STOCK-HYU-005",
+      "reference_ex_showroom": 1000000,
+      "dealer_acquisition_cost": 905000,
+      "target_selling_price": 970000,
+      "minimum_selling_price": 945000,
+      "maximum_discount": 55000
+    },
+    {
+      "stock_id": "STOCK-HYU-006",
+      "reference_ex_showroom": 1000000,
+      "dealer_acquisition_cost": 890000,
+      "target_selling_price": 960000,
+      "minimum_selling_price": 930000,
+      "maximum_discount": 70000
+    },
+    {
+      "stock_id": "STOCK-TAT-001",
+      "reference_ex_showroom": 950000,
+      "dealer_acquisition_cost": 870000,
+      "target_selling_price": 925000,
+      "minimum_selling_price": 905000,
+      "maximum_discount": 45000
+    },
+    {
+      "stock_id": "STOCK-TAT-002",
+      "reference_ex_showroom": 950000,
+      "dealer_acquisition_cost": 860000,
+      "target_selling_price": 920000,
+      "minimum_selling_price": 895000,
+      "maximum_discount": 55000
+    },
+    {
+      "stock_id": "STOCK-TAT-003",
+      "reference_ex_showroom": 950000,
+      "dealer_acquisition_cost": 835000,
+      "target_selling_price": 910000,
+      "minimum_selling_price": 875000,
+      "maximum_discount": 75000
+    },
+    {
+      "stock_id": "STOCK-TAT-004",
+      "reference_ex_showroom": 1100000,
+      "dealer_acquisition_cost": 1010000,
+      "target_selling_price": 1070000,
+      "minimum_selling_price": 1040000,
+      "maximum_discount": 60000
+    },
+    {
+      "stock_id": "STOCK-TAT-005",
+      "reference_ex_showroom": 1100000,
+      "dealer_acquisition_cost": 995000,
+      "target_selling_price": 1060000,
+      "minimum_selling_price": 1025000,
+      "maximum_discount": 75000
+    },
+    {
+      "stock_id": "STOCK-TAT-006",
+      "reference_ex_showroom": 1100000,
+      "dealer_acquisition_cost": 980000,
+      "target_selling_price": 1050000,
+      "minimum_selling_price": 1010000,
+      "maximum_discount": 90000
+    },
+    {
+      "stock_id": "STOCK-MS-001",
+      "reference_ex_showroom": 1250000,
+      "dealer_acquisition_cost": 1140000,
+      "target_selling_price": 1210000,
+      "minimum_selling_price": 1180000,
+      "maximum_discount": 70000
+    },
+    {
+      "stock_id": "STOCK-MS-002",
+      "reference_ex_showroom": 1250000,
+      "dealer_acquisition_cost": 1130000,
+      "target_selling_price": 1200000,
+      "minimum_selling_price": 1170000,
+      "maximum_discount": 80000
+    },
+    {
+      "stock_id": "STOCK-MS-003",
+      "reference_ex_showroom": 1250000,
+      "dealer_acquisition_cost": 1110000,
+      "target_selling_price": 1190000,
+      "minimum_selling_price": 1150000,
+      "maximum_discount": 100000
+    },
+    {
+      "stock_id": "STOCK-MS-004",
+      "reference_ex_showroom": 900000,
+      "dealer_acquisition_cost": 820000,
+      "target_selling_price": 875000,
+      "minimum_selling_price": 855000,
+      "maximum_discount": 45000
+    },
+    {
+      "stock_id": "STOCK-MS-005",
+      "reference_ex_showroom": 900000,
+      "dealer_acquisition_cost": 810000,
+      "target_selling_price": 870000,
+      "minimum_selling_price": 845000,
+      "maximum_discount": 55000
+    },
+    {
+      "stock_id": "STOCK-MS-006",
+      "reference_ex_showroom": 900000,
+      "dealer_acquisition_cost": 795000,
+      "target_selling_price": 860000,
+      "minimum_selling_price": 830000,
+      "maximum_discount": 70000
+    },
+    {
+      "stock_id": "STOCK-MAH-001",
+      "reference_ex_showroom": 950000,
+      "dealer_acquisition_cost": 870000,
+      "target_selling_price": 925000,
+      "minimum_selling_price": 905000,
+      "maximum_discount": 45000
+    },
+    {
+      "stock_id": "STOCK-MAH-002",
+      "reference_ex_showroom": 950000,
+      "dealer_acquisition_cost": 860000,
+      "target_selling_price": 920000,
+      "minimum_selling_price": 895000,
+      "maximum_discount": 55000
+    },
+    {
+      "stock_id": "STOCK-MAH-003",
+      "reference_ex_showroom": 950000,
+      "dealer_acquisition_cost": 840000,
+      "target_selling_price": 910000,
+      "minimum_selling_price": 880000,
+      "maximum_discount": 70000
+    },
+    {
+      "stock_id": "STOCK-MAH-004",
+      "reference_ex_showroom": 1500000,
+      "dealer_acquisition_cost": 1380000,
+      "target_selling_price": 1460000,
+      "minimum_selling_price": 1420000,
+      "maximum_discount": 80000
+    },
+    {
+      "stock_id": "STOCK-MAH-005",
+      "reference_ex_showroom": 1500000,
+      "dealer_acquisition_cost": 1360000,
+      "target_selling_price": 1450000,
+      "minimum_selling_price": 1400000,
+      "maximum_discount": 100000
+    },
+    {
+      "stock_id": "STOCK-MAH-006",
+      "reference_ex_showroom": 1500000,
+      "dealer_acquisition_cost": 1340000,
+      "target_selling_price": 1430000,
+      "minimum_selling_price": 1380000,
+      "maximum_discount": 120000
+    }
+  ]
+}
