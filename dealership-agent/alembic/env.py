@@ -15,6 +15,8 @@ from app.db.base import Base
 from app.models import dealership
 from app.models import salesperson
 from app.models import manager
+from app.models import vehicle_model
+from app.models import vehicle_variant
 
 config = context.config
 
