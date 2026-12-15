@@ -17,6 +17,8 @@ from app.models import salesperson
 from app.models import manager
 from app.models import vehicle_model
 from app.models import vehicle_variant
+from app.models import inventory
+from app.models import dealer_pricing
 
 config = context.config
 
