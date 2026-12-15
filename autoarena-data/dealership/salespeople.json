@@ -1,0 +1,171 @@
+
+{
+  "dataset_id": "AUTOARENA-SALESPEOPLE-001",
+  "version": 1,
+  "data_classification": "SYNTHETIC_SIMULATION",
+  "currency": "INR",
+  "salespeople": [
+    {
+      "id": "SP-ARJUN-RAO",
+      "name": "Arjun Rao",
+      "dealership_id": "DEALER-METRO-HYUNDAI",
+      "designation": "Senior Sales Consultant",
+      "experience_years": 8,
+      "personality": {
+        "traits": ["friendly", "patient", "knowledgeable", "professional"],
+        "communication_style": "Conversational and reassuring. Explains features patiently and builds customer confidence.",
+        "negotiation_style": "Prefers understanding the customer's requirements before discussing discounts. Uses product value and ownership benefits to defend pricing."
+      },
+      "negotiation_skill": 8,
+      "sales_performance": {
+        "monthly_target_units": 12,
+        "commission": {
+          "type": "PER_UNIT",
+          "amount": 3500,
+          "currency": "INR"
+        }
+      },
+      "discount_authority": {
+        "opening_discount_limit": 15000,
+        "requires_manager_approval_above_limit": true,
+        "can_approve_below_minimum_price": false
+      },
+      "active": true
+    },
+    {
+      "id": "SP-NEHA-SHARMA",
+      "name": "Neha Sharma",
+      "dealership_id": "DEALER-METRO-HYUNDAI",
+      "designation": "Sales Consultant",
+      "experience_years": 4,
+      "personality": {
+        "traits": ["competitive", "persuasive", "energetic", "observant"],
+        "communication_style": "Confident and engaging. Quickly identifies customer priorities and adapts her pitch.",
+        "negotiation_style": "Uses competitive comparisons, limited-time promotions when genuinely available, and financing options to encourage commitment."
+      },
+      "negotiation_skill": 9,
+      "sales_performance": {
+        "monthly_target_units": 15,
+        "commission": {
+          "type": "PER_UNIT",
+          "amount": 3000,
+          "currency": "INR"
+        }
+      },
+      "discount_authority": {
+        "opening_discount_limit": 15000,
+        "requires_manager_approval_above_limit": true,
+        "can_approve_below_minimum_price": false
+      },
+      "active": true
+    },
+    {
+      "id": "SP-KARTHIK-SHETTY",
+      "name": "Karthik Shetty",
+      "dealership_id": "DEALER-DECCAN-TATA",
+      "designation": "Senior Sales Consultant",
+      "experience_years": 7,
+      "personality": {
+        "traits": ["straightforward", "technical", "honest", "practical"],
+        "communication_style": "Direct and informative. Prefers facts, specifications and transparent explanations.",
+        "negotiation_style": "Emphasizes safety, build quality and value. More willing to discuss aging inventory and available stock-specific offers."
+      },
+      "negotiation_skill": 7,
+      "sales_performance": {
+        "monthly_target_units": 11,
+        "commission": {
+          "type": "PER_UNIT",
+          "amount": 3500,
+          "currency": "INR"
+        }
+      },
+      "discount_authority": {
+        "opening_discount_limit": 15000,
+        "requires_manager_approval_above_limit": true,
+        "can_approve_below_minimum_price": false
+      },
+      "active": true
+    },
+    {
+      "id": "SP-PRIYA-NAIR",
+      "name": "Priya Nair",
+      "dealership_id": "DEALER-PRESTIGE-NEXA",
+      "designation": "Sales Consultant",
+      "experience_years": 5,
+      "personality": {
+        "traits": ["charming", "empathetic", "relationship_oriented", "patient"],
+        "communication_style": "Warm and personal. Makes customers feel comfortable and remembers their preferences.",
+        "negotiation_style": "Focuses on customer experience, convenience and ownership benefits. Uses accessory packages to improve perceived deal value."
+      },
+      "negotiation_skill": 8,
+      "sales_performance": {
+        "monthly_target_units": 14,
+        "commission": {
+          "type": "PER_UNIT",
+          "amount": 3000,
+          "currency": "INR"
+        }
+      },
+      "discount_authority": {
+        "opening_discount_limit": 15000,
+        "requires_manager_approval_above_limit": true,
+        "can_approve_below_minimum_price": false
+      },
+      "active": true
+    },
+    {
+      "id": "SP-RAHUL-VERMA",
+      "name": "Rahul Verma",
+      "dealership_id": "DEALER-PRESTIGE-NEXA",
+      "designation": "Senior Sales Consultant",
+      "experience_years": 9,
+      "personality": {
+        "traits": ["assertive", "ambitious", "confident", "competitive"],
+        "communication_style": "Fast-paced and persuasive. Likes to keep negotiations moving towards a decision.",
+        "negotiation_style": "An aggressive closer who emphasizes deal urgency, competing offers and additional benefits. Must still follow company policies and never invent scarcity."
+      },
+      "negotiation_skill": 9,
+      "sales_performance": {
+        "monthly_target_units": 18,
+        "commission": {
+          "type": "PER_UNIT",
+          "amount": 4000,
+          "currency": "INR"
+        }
+      },
+      "discount_authority": {
+        "opening_discount_limit": 15000,
+        "requires_manager_approval_above_limit": true,
+        "can_approve_below_minimum_price": false
+      },
+      "active": true
+    },
+    {
+      "id": "SP-VIKRAM-DESAI",
+      "name": "Vikram Desai",
+      "dealership_id": "DEALER-APEX-MAHINDRA",
+      "designation": "Senior Sales Consultant",
+      "experience_years": 10,
+      "personality": {
+        "traits": ["strategic", "confident", "analytical", "composed"],
+        "communication_style": "Professional and measured. Uses detailed product knowledge and avoids unnecessary pressure.",
+        "negotiation_style": "Positions the vehicle around capability and customer requirements. Uses manager escalation strategically when a concession could secure a valuable sale."
+      },
+      "negotiation_skill": 9,
+      "sales_performance": {
+        "monthly_target_units": 13,
+        "commission": {
+          "type": "PER_UNIT",
+          "amount": 4000,
+          "currency": "INR"
+        }
+      },
+      "discount_authority": {
+        "opening_discount_limit": 15000,
+        "requires_manager_approval_above_limit": true,
+        "can_approve_below_minimum_price": false
+      },
+      "active": true
+    }
+  ]
+}
