@@ -1,0 +1,172 @@
+
+{
+  "dataset_id": "AUTOARENA-DISCOUNT-POLICIES-001",
+  "version": 1,
+  "data_classification": "CONFIDENTIAL_DEALERSHIP_POLICY",
+  "currency": "INR",
+  "company_policy": {
+    "id": "ASTRA-GROUP-DISCOUNT-POLICY",
+    "opening_discount_limit": 15000,
+    "salesperson_authority": {
+      "maximum_discount_without_manager_approval": 15000,
+      "can_change_minimum_selling_price": false,
+      "can_override_pricing_validation": false
+    },
+    "manager_authority": {
+      "can_approve_additional_discount": true,
+      "can_approve_below_minimum_selling_price": false,
+      "must_record_approval_reason": true,
+      "must_record_approved_amount": true
+    },
+    "pricing_rules": [
+      {
+        "id": "POLICY-001",
+        "rule": "Every vehicle sale must meet or exceed its configured minimum selling price.",
+        "enforcement": "HARD_BLOCK"
+      },
+      {
+        "id": "POLICY-002",
+        "rule": "A salesperson may offer discounts up to their authorized limit without manager approval.",
+        "enforcement": "HARD_LIMIT"
+      },
+      {
+        "id": "POLICY-003",
+        "rule": "Discounts exceeding salesperson authority require manager approval before being offered.",
+        "enforcement": "APPROVAL_REQUIRED"
+      },
+      {
+        "id": "POLICY-004",
+        "rule": "Discounts must be calculated against the applicable reference ex-showroom price.",
+        "enforcement": "HARD_VALIDATION"
+      },
+      {
+        "id": "POLICY-005",
+        "rule": "Manufacturer offers may only be represented as available when supported by configured eligibility and campaign data.",
+        "enforcement": "HARD_VALIDATION"
+      },
+      {
+        "id": "POLICY-006",
+        "rule": "Accessories, insurance, extended warranty and other optional products must be itemized separately.",
+        "enforcement": "HARD_VALIDATION"
+      },
+      {
+        "id": "POLICY-007",
+        "rule": "Salespeople must not invent competing quotations, promotional deadlines or stock scarcity.",
+        "enforcement": "HARD_BLOCK"
+      },
+      {
+        "id": "POLICY-008",
+        "rule": "A customer booking requires explicit customer confirmation.",
+        "enforcement": "HARD_VALIDATION"
+      },
+      {
+        "id": "POLICY-009",
+        "rule": "All manager approvals and customer-facing offers must be recorded in the negotiation history.",
+        "enforcement": "AUDIT_REQUIRED"
+      },
+      {
+        "id": "POLICY-010",
+        "rule": "A salesperson cannot promise a discount or benefit that has not been authorized.",
+        "enforcement": "HARD_BLOCK"
+      }
+    ]
+  },
+  "dealership_overrides": [
+    {
+      "dealership_id": "DEALER-METRO-HYUNDAI",
+      "strategy": "MARGIN_PROTECTION",
+      "rules": [
+        {
+          "id": "HYU-001",
+          "rule": "Prefer value additions, financing options and product benefits before increasing price discounts."
+        },
+        {
+          "id": "HYU-002",
+          "rule": "Escalate larger concessions when a customer presents a verifiable competing quotation."
+        }
+      ]
+    },
+    {
+      "dealership_id": "DEALER-DECCAN-TATA",
+      "strategy": "INVENTORY_CLEARANCE",
+      "rules": [
+        {
+          "id": "TAT-001",
+          "rule": "Aging inventory may qualify for additional manager-approved discounts."
+        },
+        {
+          "id": "TAT-002",
+          "rule": "Inventory age alone does not authorize a salesperson to bypass the minimum selling price."
+        },
+        {
+          "id": "TAT-003",
+          "rule": "Vehicle manufacturing date must be disclosed accurately when relevant to the customer's decision."
+        }
+      ]
+    },
+    {
+      "dealership_id": "DEALER-PRESTIGE-NEXA",
+      "strategy": "VOLUME_AND_ACCESSORIES",
+      "rules": [
+        {
+          "id": "NEXA-001",
+          "rule": "Accessory bundles may be used to improve the perceived value of an offer."
+        },
+        {
+          "id": "NEXA-002",
+          "rule": "Optional accessories must be separately priced and must not be represented as mandatory."
+        },
+        {
+          "id": "NEXA-003",
+          "rule": "Sales targets may influence negotiation strategy but cannot override pricing restrictions."
+        }
+      ]
+    },
+    {
+      "dealership_id": "DEALER-APEX-MAHINDRA",
+      "strategy": "PRODUCT_POSITIONING",
+      "rules": [
+        {
+          "id": "MAH-001",
+          "rule": "Emphasize product capabilities and suitability before discussing discounts."
+        },
+        {
+          "id": "MAH-002",
+          "rule": "Manager escalation may be used for strategically valuable sales opportunities."
+        },
+        {
+          "id": "MAH-003",
+          "rule": "Every approved concession must remain within the configured minimum selling price."
+        }
+      ]
+    }
+  ],
+  "approval_workflow": {
+    "steps": [
+      "SALESPERSON_IDENTIFIES_REQUIRED_CONCESSION",
+      "SALESPERSON_SUBMITS_APPROVAL_REQUEST",
+      "MANAGER_REVIEWS_CUSTOMER_CONTEXT_AND_VEHICLE_MARGIN",
+      "MANAGER_APPROVES_OR_REJECTS",
+      "APPLICATION_VALIDATES_APPROVED_AMOUNT",
+      "APPROVAL_AND_FINAL_OFFER_ARE_RECORDED"
+    ],
+    "approval_request_fields": [
+      "negotiation_id",
+      "stock_id",
+      "requested_discount",
+      "current_offer",
+      "requested_offer",
+      "customer_reason",
+      "competing_offer_reference",
+      "salesperson_id"
+    ],
+    "approval_result_fields": [
+      "approval_id",
+      "decision",
+      "approved_discount",
+      "manager_id",
+      "reason",
+      "created_at"
+    ]
+  }
+}
