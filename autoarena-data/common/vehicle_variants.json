@@ -330,6 +330,45 @@
       "rear_camera": true,
       "verification_status": "VERIFIED",
       "source": "https://www.hyundai.com/in/en/find-a-car/creta/features"
+    },
+    {
+        "variant_id": "HYU-VENUE-HX4-PETROL-MT",
+        "model_id": "HYU-VENUE",
+        "variant_name": "HX4",
+        "fuel_type": "PETROL",
+        "engine": "1.2L Kappa MPi Petrol",
+        "transmission": "5-Speed MT",
+        "transmission_category": "MANUAL",
+        "seating_capacity": 5,
+        "rear_camera": true,
+        "verification_status": "VERIFIED",
+        "source": "https://www.hyundai.com/in/en/find-a-car/venue/features"
+    },
+    {
+        "variant_id": "HYU-VENUE-HX5-TURBO-PETROL-DCT",
+        "model_id": "HYU-VENUE",
+        "variant_name": "HX5",
+        "fuel_type": "PETROL",
+        "engine": "1.0L Turbo GDi Petrol",
+        "transmission": "DCT",
+        "transmission_category": "AUTOMATIC",
+        "seating_capacity": 5,
+        "rear_camera": true,
+        "verification_status": "VERIFIED",
+        "source": "https://www.hyundai.com/in/en/find-a-car/venue/features"
+    },
+    {
+        "variant_id": "HYU-VENUE-HX8-TURBO-PETROL-DCT",
+        "model_id": "HYU-VENUE",
+        "variant_name": "HX8",
+        "fuel_type": "PETROL",
+        "engine": "1.0L Turbo GDi Petrol",
+        "transmission": "DCT",
+        "transmission_category": "AUTOMATIC",
+        "seating_capacity": 5,
+        "rear_camera": true,
+        "verification_status": "VERIFIED",
+        "source": "https://www.hyundai.com/in/en/find-a-car/venue/features"
     }
   ]
 }
