@@ -486,6 +486,114 @@
   "rear_camera": true,
   "verification_status": "VERIFIED",
   "source": "https://www.nexaexperience.com/grand-vitara"
+},
+{
+  "variant_id": "MS-BREZZA-LXI-PETROL-MT",
+  "model_id": "MS-BREZZA",
+  "variant_name": "LXI",
+  "fuel_type": "PETROL",
+  "engine": "1.5L K15C Petrol",
+  "transmission": "5-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 5,
+  "verification_status": "VERIFIED",
+  "source": "https://www.marutisuzuki.com/arena/brezza/price"
+},
+{
+  "variant_id": "MS-BREZZA-VXI-PETROL-AT",
+  "model_id": "MS-BREZZA",
+  "variant_name": "VXI",
+  "fuel_type": "PETROL",
+  "engine": "1.5L K15C Smart Hybrid Petrol",
+  "transmission": "6-Speed AT",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "verification_status": "VERIFIED",
+  "source": "https://www.marutisuzuki.com/arena/brezza/price"
+},
+{
+  "variant_id": "MS-BREZZA-ZXI-CNG-MT",
+  "model_id": "MS-BREZZA",
+  "variant_name": "ZXI CNG",
+  "fuel_type": "CNG",
+  "engine": "1.5L K15C CNG",
+  "transmission": "5-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 5,
+  "verification_status": "VERIFIED",
+  "source": "https://www.marutisuzuki.com/arena/brezza/price"
+},
+{
+  "variant_id": "MAH-XUV-3XO-MX1-PETROL-MT",
+  "model_id": "MAH-XUV-3XO",
+  "variant_name": "MX1",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Turbo Petrol",
+  "transmission": "6-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 5,
+  "verification_status": "VERIFIED",
+  "source": "https://auto.mahindra.com/own-online/variant-selection?mgc=x3xo"
+},
+{
+  "variant_id": "MAH-XUV-3XO-AX5-PETROL-AT",
+  "model_id": "MAH-XUV-3XO",
+  "variant_name": "AX5",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Turbo Petrol",
+  "transmission": "6-Speed Automatic",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "verification_status": "VERIFIED",
+  "source": "https://auto.mahindra.com/own-online/variant-selection?mgc=x3xo"
+},
+{
+  "variant_id": "MAH-XUV-3XO-AX5-DIESEL-AMT",
+  "model_id": "MAH-XUV-3XO",
+  "variant_name": "AX5",
+  "fuel_type": "DIESEL",
+  "engine": "1.5L Turbo Diesel",
+  "transmission": "AutoSHIFT+",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "verification_status": "VERIFIED",
+  "source": "https://auto.mahindra.com/own-online/variant-selection?mgc=x3xo"
+},
+{
+  "variant_id": "MAH-SCORPIO-N-Z2-PETROL-MT",
+  "model_id": "MAH-SCORPIO-N",
+  "variant_name": "Z2",
+  "fuel_type": "PETROL",
+  "engine": "2.0L mStallion Turbo Petrol",
+  "transmission": "6-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 7,
+  "verification_status": "VERIFIED",
+  "source": "https://auto.mahindra.com/own-online/variant-selection?mgc=SCN"
+},
+{
+  "variant_id": "MAH-SCORPIO-N-Z4-DIESEL-AT",
+  "model_id": "MAH-SCORPIO-N",
+  "variant_name": "Z4",
+  "fuel_type": "DIESEL",
+  "engine": "2.2L mHawk Diesel",
+  "transmission": "6-Speed AT",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 7,
+  "verification_status": "VERIFIED",
+  "source": "https://auto.mahindra.com/own-online/variant-selection?mgc=SCN"
+},
+{
+  "variant_id": "MAH-SCORPIO-N-Z8L-DIESEL-4WD-AT",
+  "model_id": "MAH-SCORPIO-N",
+  "variant_name": "Z8L",
+  "fuel_type": "DIESEL",
+  "engine": "2.2L mHawk Diesel",
+  "transmission": "6-Speed AT 4WD",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 7,
+  "verification_status": "VERIFIED",
+  "source": "https://auto.mahindra.com/own-online/variant-selection?mgc=SCN"
 }
   ]
 }
