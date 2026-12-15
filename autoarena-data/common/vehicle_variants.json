@@ -369,6 +369,45 @@
         "rear_camera": true,
         "verification_status": "VERIFIED",
         "source": "https://www.hyundai.com/in/en/find-a-car/venue/features"
-    }
+    },
+    {
+  "variant_id": "TAT-NEXON-SMART-PETROL-MT",
+  "model_id": "TAT-NEXON",
+  "variant_name": "Smart",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Turbocharged Revotron Petrol",
+  "transmission": "5-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 5,
+  "rear_camera": false,
+  "verification_status": "VERIFIED",
+  "source": "https://cars.tatamotors.com/nexon/ice.html"
+},
+{
+  "variant_id": "TAT-NEXON-PURE-PLUS-PETROL-AMT",
+  "model_id": "TAT-NEXON",
+  "variant_name": "Pure+",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Turbocharged Revotron Petrol",
+  "transmission": "6-Speed AMT",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "rear_camera": true,
+  "verification_status": "VERIFIED",
+  "source": "https://cars.tatamotors.com/nexon/ice.html"
+},
+{
+  "variant_id": "TAT-NEXON-CREATIVE-PETROL-DCT",
+  "model_id": "TAT-NEXON",
+  "variant_name": "Creative",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Turbocharged Revotron Petrol",
+  "transmission": "7-Speed DCT",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "rear_camera": true,
+  "verification_status": "VERIFIED",
+  "source": "https://cars.tatamotors.com/nexon/ice.html"
+}
   ]
 }
