@@ -408,6 +408,45 @@
   "rear_camera": true,
   "verification_status": "VERIFIED",
   "source": "https://cars.tatamotors.com/nexon/ice.html"
+},
+{
+  "variant_id": "TAT-CURVV-SMART-X-PETROL-MT",
+  "model_id": "TAT-CURVV",
+  "variant_name": "Smart X",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Revotron Turbo Petrol",
+  "transmission": "6-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 5,
+  "rear_camera": false,
+  "verification_status": "VERIFIED",
+  "source": "https://tatamotors-prod.adobecqms.net/curvv/ice/specifications.html"
+},
+{
+  "variant_id": "TAT-CURVV-PURE-X-PETROL-DCA",
+  "model_id": "TAT-CURVV",
+  "variant_name": "Pure X",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Revotron Turbo Petrol",
+  "transmission": "7-Speed DCA",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "rear_camera": true,
+  "verification_status": "VERIFIED",
+  "source": "https://tatamotors-prod.adobecqms.net/curvv/ice/specifications.html"
+},
+{
+  "variant_id": "TAT-CURVV-ACCOMPLISHED-X-PLUS-GDI-DCA",
+  "model_id": "TAT-CURVV",
+  "variant_name": "Accomplished X+",
+  "fuel_type": "PETROL",
+  "engine": "1.2L Hyperion Turbo GDI Petrol",
+  "transmission": "7-Speed DCA",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "rear_camera": true,
+  "verification_status": "VERIFIED",
+  "source": "https://tatamotors-prod.adobecqms.net/curvv/ice/specifications.html"
 }
   ]
 }
