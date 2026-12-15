@@ -12,7 +12,7 @@ from app.core.config import settings
 from app.db.base import Base
 
 # Import models here as we create them.
-# from app.models import dealership
+from app.models import dealership
 
 config = context.config
 
