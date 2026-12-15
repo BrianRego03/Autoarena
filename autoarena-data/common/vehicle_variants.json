@@ -241,19 +241,6 @@
       "source": "https://www.hyundai.com/in/en/find-a-car/creta/features"
     },
     {
-      "variant_id": "HYU-CRETA-SX-PREMIUM-DIESEL-MT",
-      "model_id": "HYU-CRETA",
-      "variant_name": "SX Premium",
-      "fuel_type": "DIESEL",
-      "engine": "1.5L U2 CRDi Diesel",
-      "transmission": "MT",
-      "transmission_category": "MANUAL",
-      "seating_capacity": 5,
-      "rear_camera": true,
-      "verification_status": "VERIFIED",
-      "source": "https://www.hyundai.com/in/en/find-a-car/creta/features"
-    },
-    {
       "variant_id": "HYU-CRETA-KING-DIESEL-MT",
       "model_id": "HYU-CRETA",
       "variant_name": "King",
