@@ -447,6 +447,45 @@
   "rear_camera": true,
   "verification_status": "VERIFIED",
   "source": "https://tatamotors-prod.adobecqms.net/curvv/ice/specifications.html"
+},
+{
+  "variant_id": "MS-GRAND-VITARA-SIGMA-PETROL-MT",
+  "model_id": "MS-GRAND-VITARA",
+  "variant_name": "Sigma",
+  "fuel_type": "PETROL",
+  "engine": "1.5L K15C Smart Hybrid Petrol",
+  "transmission": "5-Speed MT",
+  "transmission_category": "MANUAL",
+  "seating_capacity": 5,
+  "rear_camera": false,
+  "verification_status": "VERIFIED",
+  "source": "https://www.nexaexperience.com/grand-vitara"
+},
+{
+  "variant_id": "MS-GRAND-VITARA-DELTA-PETROL-AT",
+  "model_id": "MS-GRAND-VITARA",
+  "variant_name": "Delta",
+  "fuel_type": "PETROL",
+  "engine": "1.5L K15C Smart Hybrid Petrol",
+  "transmission": "6-Speed AT",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "rear_camera": true,
+  "verification_status": "VERIFIED",
+  "source": "https://www.nexaexperience.com/grand-vitara"
+},
+{
+  "variant_id": "MS-GRAND-VITARA-ZETA-PLUS-HYBRID-CVT",
+  "model_id": "MS-GRAND-VITARA",
+  "variant_name": "Zeta+",
+  "fuel_type": "HYBRID",
+  "engine": "1.5L Intelligent Electric Hybrid",
+  "transmission": "e-CVT",
+  "transmission_category": "AUTOMATIC",
+  "seating_capacity": 5,
+  "rear_camera": true,
+  "verification_status": "VERIFIED",
+  "source": "https://www.nexaexperience.com/grand-vitara"
 }
   ]
 }
